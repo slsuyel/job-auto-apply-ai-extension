@@ -132,9 +132,19 @@ element.dispatchEvent(new Event('input', { bubbles: true }));
 - **ToS Compliance**: The extension fills inputs matching user settings page-by-page. It does not perform crawling, background submissions, or script-run spam.
 
 ---
-
 ## Future Improvements
 1. **Resume AI Matcher**: Auto-select the best fitting resume from the database by prompting Gemini with the scraped job description and matching skills.
 2. **Field Verification Highlights**: Color-code filled fields in green, and required/unfilled fields in yellow to guide user manual reviews before clicking submit.
 3. **Custom Q&A Learning**: Automatically remember answers filled by the user for novel questions, saving them directly to the Custom QA list.
-# job-auto-apply-ai
+
+---
+
+## Developer Info
+**Suyel Haque**  
+*Frontend Developer*  
+- **Email**: slsuyel@gmail.com  
+- **Phone**: +8801722597565  
+- **Portfolio**: [suyel.vercel.app](https://suyel.vercel.app)  
+- **LinkedIn**: [linkedin.com/in/slsuyel](https://linkedin.com/in/slsuyel)  
+- **GitHub**: [github.com/slsuyel](https://github.com/slsuyel)  
+- **Location**: Dhaka, Bangladesh  
